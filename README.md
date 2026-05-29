@@ -36,7 +36,21 @@ python3 -m http.server 8080
 
 This is a static site. You can host it on:
 
-- **GitHub Pages** — push to `main` and enable Pages in repo settings
+### GitHub Pages (auto-deploy via Actions)
+
+A workflow at `.github/workflows/deploy-pages.yml` builds and publishes the site on every push to `main`.
+
+**One-time setup:**
+
+1. Go to **Settings → Pages** in this repo.
+2. Under **Build and deployment → Source**, choose **GitHub Actions**.
+3. Push to `main` (or re-run the latest workflow). The site will be live at:
+   `https://gozetaph0deco.github.io/hamed-website/`
+
+After the first run, every commit to `main` triggers a fresh deploy automatically.
+
+### Other hosts
+
 - **Vercel** — `vercel deploy`
 - **Netlify** — drag-and-drop the folder
 - **Cloudflare Pages** — connect the repo
